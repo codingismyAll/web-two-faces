@@ -471,7 +471,7 @@
 <body>
 
 <div class="banner">
-  <strong>Web 的两张脸</strong> — 同一个服务，人类和 AI 看到的完全不同
+  <strong>Web 的两张脸</strong> — 同一个服务，人类和 Claw 看到的完全不同
 </div>
 
 <div class="switcher">
@@ -479,7 +479,7 @@
   <div class="toggle-track" id="toggle" onclick="toggleMode()">
     <div class="toggle-thumb"></div>
   </div>
-  <span class="switcher-label right" id="label-ai">🤖 AI 视角</span>
+  <span class="switcher-label right" id="label-ai">🦐 Claw 视角</span>
 </div>
 
 <div class="explanation" id="explanation">
@@ -587,7 +587,7 @@
         <span class="terminal-dot dot-red"></span>
         <span class="terminal-dot dot-yellow"></span>
         <span class="terminal-dot dot-green"></span>
-        <span>AI Agent Request</span>
+        <span>OpenClaw Request</span>
       </div>
       <div class="ai-section-header">
         <span class="ai-method method-get">GET</span>
@@ -637,7 +637,7 @@
         <span class="terminal-dot dot-red"></span>
         <span class="terminal-dot dot-yellow"></span>
         <span class="terminal-dot dot-green"></span>
-        <span>AI Agent Request</span>
+        <span>OpenClaw Request</span>
       </div>
       <div class="ai-section-header">
         <span class="ai-method method-get">GET</span>
@@ -694,7 +694,7 @@
         <span class="ai-endpoint">tools/purchase</span>
       </div>
       <div class="ai-section-body">
-        <div class="code-block"><span class="comment">// AI Agent 可通过 MCP 协议直接调用的操作</span>
+        <div class="code-block"><span class="comment">// Claw 可通过 MCP 协议直接调用的操作</span>
 <span class="bracket">{</span>
   <span class="key">"name"</span>: <span class="string">"purchase_product"</span>,
   <span class="key">"description"</span>: <span class="string">"为用户购买指定商品"</span>,
@@ -729,7 +729,7 @@
         <span class="ai-endpoint">JSON-LD / Schema.org</span>
       </div>
       <div class="ai-section-body">
-        <div class="code-block"><span class="comment">// 嵌入在HTML页面中的结构化数据，搜索引擎和AI均可解析</span>
+        <div class="code-block"><span class="comment">// 嵌入在HTML页面中的结构化数据，搜索引擎和Claw均可解析</span>
 <span class="bracket">{</span>
   <span class="key">"@context"</span>: <span class="string">"https://schema.org"</span>,
   <span class="key">"@type"</span>: <span class="string">"Product"</span>,
@@ -766,7 +766,7 @@
     if (isAiMode) {
       labelHuman.classList.remove('active');
       labelAi.classList.add('active');
-      explanation.textContent = 'AI Agent 看到的是结构化数据、API 接口和 MCP 协议 —— 高效、精准、零废话';
+      explanation.textContent = 'Claw（如 OpenClaw）看到的是结构化数据、API 接口和 MCP 协议 —— 高效、精准、零废话';
     } else {
       labelHuman.classList.add('active');
       labelAi.classList.remove('active');
